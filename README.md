@@ -36,6 +36,6 @@ I'm in multiple fandoms, yea? but still, when interacting about ANY fandom i'm i
 </p>
 
 <p align="center">
-  <a href="https://github.com/WiltingLilies/Ray">Sayuki</a>
+  <a href="https://github.com/WiltingLilies">Sayuki</a>
 </p>
 
